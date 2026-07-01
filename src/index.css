@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;900&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans KR", "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Noto Sans KR", sans-serif;
+  --font-serif: "Playfair Display", "Georgia", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-natural-bg: #F9F8F3;
+  --color-natural-text: #2C332A;
+  --color-natural-primary: #4A6741;
+  --color-natural-primary-hover: #3b5234;
+  --color-natural-secondary: #E0D8C3;
+  --color-natural-secondary-hover: #d2c8ae;
+  --color-natural-muted: #5A5A40;
+  --color-natural-accent: #A7C080;
+  --color-natural-light: #F5F5F0;
+  --color-natural-dark: #2C332A;
+}
+
+/* Custom scrollbar styling for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F5F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E0D8C3;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4A6741;
+}
+
+/* Base custom styles if any */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-natural-bg);
+  color: var(--color-natural-text);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+.font-serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+}

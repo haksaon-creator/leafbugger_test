@@ -1,0 +1,6 @@
+{
+  "name": "리프버거 가맹 안내",
+  "description": "친환경 프리미엄 수제버거 브랜드 '리프버거'의 창업 안내, 수익 분석, 인테리어 컨셉 및 실시간 가맹 상담 신청을 제공하는 공식 가맹점주 모집 홈페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
