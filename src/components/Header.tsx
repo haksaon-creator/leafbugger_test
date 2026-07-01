@@ -26,10 +26,11 @@ export default function Header({ onNavigate, isAdminMode, setIsAdminMode, active
 
   const navItems = [
     { id: "brand-story", label: "브랜드 스토리" },
-    { id: "revenue-structure", label: "수익 분석 & 창업비용" },
-    { id: "store-gallery", label: "매장 인테리어 & 성공사례" },
-    { id: "blog-reviews", label: "고객 후기 & SNS" },
-    { id: "inquiry-form", label: "가맹 상담 예약" },
+    { id: "menu-section", label: "시그니처 메뉴" },
+    { id: "revenue-structure", label: "수익 & 창업비용" },
+    { id: "store-gallery", label: "매장 & 성공사례" },
+    { id: "blog-reviews", label: "고객 후기" },
+    { id: "inquiry-form", label: "가맹상담" },
   ];
 
   const handleNavClick = (id: string) => {
@@ -69,15 +70,15 @@ export default function Header({ onNavigate, isAdminMode, setIsAdminMode, active
           </div>
 
           {/* Desktop Nav */}
-          <nav id="desktop-nav" className="hidden md:flex items-center space-x-8 lg:space-x-10">
+          <nav id="desktop-nav" className="hidden md:flex items-center space-x-3 lg:space-x-5 xl:space-x-8">
             {navItems.map((item) => (
               <button
                 key={item.id}
                 id={`nav-btn-${item.id}`}
                 onClick={() => handleNavClick(item.id)}
-                className={`text-[15px] font-bold tracking-tight transition-all hover:text-natural-primary cursor-pointer ${
+                className={`text-[13px] lg:text-[14px] xl:text-[15px] font-bold tracking-tight transition-all hover:text-natural-primary cursor-pointer whitespace-nowrap ${
                   activeSection === item.id
-                    ? "text-natural-primary font-extrabold border-b-2 border-natural-primary pb-1"
+                    ? "text-natural-primary font-extrabold border-b-2 border-natural-primary pb-0.5"
                     : "text-natural-text/90"
                 }`}
               >
@@ -87,11 +88,11 @@ export default function Header({ onNavigate, isAdminMode, setIsAdminMode, active
           </nav>
 
           {/* Right Action buttons */}
-          <div id="header-actions" className="hidden md:flex items-center space-x-3">
+          <div id="header-actions" className="hidden md:flex items-center space-x-2 xl:space-x-3">
             <button
               id="admin-toggle-btn"
               onClick={() => setIsAdminMode(!isAdminMode)}
-              className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold tracking-tight transition-all cursor-pointer ${
+              className={`hidden lg:flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg text-[11px] xl:text-xs font-semibold tracking-tight transition-all cursor-pointer whitespace-nowrap ${
                 isAdminMode
                   ? "bg-natural-light text-natural-primary border border-natural-secondary"
                   : "bg-natural-light text-natural-muted border border-natural-secondary/50 hover:bg-natural-secondary/30"
@@ -100,7 +101,8 @@ export default function Header({ onNavigate, isAdminMode, setIsAdminMode, active
               {isAdminMode ? (
                 <>
                   <ShieldCheck className="w-3.5 h-3.5 text-natural-primary" />
-                  <span>본사 관리자 모드 On</span>
+                  <span className="hidden xl:inline">본사 관리자 모드 On</span>
+                  <span className="xl:hidden">관리자 On</span>
                 </>
               ) : (
                 <>
@@ -112,7 +114,7 @@ export default function Header({ onNavigate, isAdminMode, setIsAdminMode, active
             <button
               id="header-cta-btn"
               onClick={() => handleNavClick("inquiry-form")}
-              className="bg-natural-primary hover:bg-natural-primary-hover text-white font-bold text-xs px-6 py-2.5 rounded-full shadow-lg shadow-natural-primary/20 transition-all hover:shadow-xl transform hover:-translate-y-0.5 cursor-pointer"
+              className="bg-natural-primary hover:bg-natural-primary-hover text-white font-bold text-[11px] lg:text-xs px-3 lg:px-5 xl:px-6 py-2 lg:py-2.5 rounded-full shadow-lg shadow-natural-primary/20 transition-all hover:shadow-xl transform hover:-translate-y-0.5 cursor-pointer whitespace-nowrap"
             >
               창업 안내서 받기
             </button>

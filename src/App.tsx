@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import Header from "./components/Header";
 import HeroSection from "./components/HeroSection";
 import BrandStorySection from "./components/BrandStorySection";
+import MenuSection from "./components/MenuSection";
 import RevenueSection from "./components/RevenueSection";
 import GallerySection from "./components/GallerySection";
 import ReviewsSection from "./components/ReviewsSection";
@@ -31,7 +32,7 @@ export default function App() {
   useEffect(() => {
     if (isAdminMode) return;
 
-    const sections = ["hero", "brand-story", "revenue-structure", "store-gallery", "blog-reviews", "inquiry-form"];
+    const sections = ["hero", "brand-story", "menu-section", "revenue-structure", "store-gallery", "blog-reviews", "inquiry-form"];
     const handleScroll = () => {
       const scrollPosition = window.scrollY + 200;
 
@@ -95,6 +96,9 @@ export default function App() {
 
           {/* 2. Brand USP and modular features */}
           <BrandStorySection />
+
+          {/* New Section: Interactive Menu & Pricing Gallery */}
+          <MenuSection />
 
           {/* 3. Franchise Investment Fees and Dynamic profit Calculator */}
           <RevenueSection />

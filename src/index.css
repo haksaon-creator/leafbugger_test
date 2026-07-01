@@ -7,16 +7,16 @@
   --font-serif: "Playfair Display", "Georgia", serif;
   --font-mono: "JetBrains Mono", monospace;
 
-  --color-natural-bg: #F9F8F3;
-  --color-natural-text: #2C332A;
-  --color-natural-primary: #4A6741;
-  --color-natural-primary-hover: #3b5234;
-  --color-natural-secondary: #E0D8C3;
-  --color-natural-secondary-hover: #d2c8ae;
-  --color-natural-muted: #5A5A40;
-  --color-natural-accent: #A7C080;
-  --color-natural-light: #F5F5F0;
-  --color-natural-dark: #2C332A;
+  --color-natural-bg: #FAF9F5;
+  --color-natural-text: #1C241B;
+  --color-natural-primary: #004D26;
+  --color-natural-primary-hover: #00361A;
+  --color-natural-secondary: #E1E6DF;
+  --color-natural-secondary-hover: #D0D6CD;
+  --color-natural-muted: #4F5E4E;
+  --color-natural-accent: #E9B12E;
+  --color-natural-light: #F2F5F1;
+  --color-natural-dark: #003017;
 }
 
 /* Custom scrollbar styling for a premium feel */
